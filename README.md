@@ -27,6 +27,6 @@ Where the given string is the image filename to be set.
 
 # General info
 
-* Version: 0.1.0
+* Version: 0.1.1
 * License: MIT
 * Author: Alexander F. Rødseth &lt;xyproto@archlinux.org&gt;
